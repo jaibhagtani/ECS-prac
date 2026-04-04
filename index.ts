@@ -14,7 +14,7 @@ app.get("/cpu", (req : any, res: any) => {
         Math.random();
     }
 
-    res.send("Hello ji");
+    res.send("Haa ji");
 });
 
 
